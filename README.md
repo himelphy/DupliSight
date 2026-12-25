@@ -1,5 +1,7 @@
 
+--------------------------------------------
 DupliSight: Identify and Remove Duplicates
+--------------------------------------------
 
 OVERVIEW
 
