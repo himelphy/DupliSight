@@ -5,9 +5,7 @@ DupliSight: Identify and Remove Duplicates
 
 OVERVIEW
 
-DupliSight is an R Shiny application designed to detect and remove exact or 
-fuzzy (near-exact) duplicate titles from Excel (.xlsx) datasets using the 
-Jaro-Winkler string similarity algorithm.
+DupliSight is an R Shiny application designed to detect and remove exact or  fuzzy (near-exact) duplicate titles from Excel (.xlsx) datasets using the  Jaro-Winkler string similarity algorithm. This Shiny application helps in duplicate removal for systematic review and meta-analysis.
 
 --------------------------------------------
 QUICK START USER GUIDE
